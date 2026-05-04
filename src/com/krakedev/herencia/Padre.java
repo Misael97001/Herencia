@@ -9,14 +9,17 @@ public class Padre {
 	
 	
 	
-	public Padre() {
-		this.defectos=0;
-		this.virtudes=0;
-		this.totalAhorrado=0;
-		this.nombre="";
+//	public Padre() {
+//		this.defectos=0;
+//		this.virtudes=0;
+//		this.totalAhorrado=0;
+//		this.nombre="";
+//	}
+
+	public Padre(int virtudes, int defectos){
+		this.virtudes=virtudes;
+		this.defectos=defectos;
 	}
-	
-	
 	
 	
 	public String getNombre() {

@@ -6,8 +6,8 @@ public class TestConstructor1 {
 
 	public static void main(String[] args) {
 
-		new Hija();
-
+		Hija h=new Hija(3,2);
+		System.out.println(h);
 	}
 
 }

@@ -6,7 +6,7 @@ public class TestHija {
 
 	public static void main(String[] args) {
 
-		Hija hija = new Hija();
+		Hija hija = new Hija(3,10);
 		hija.escucharBadBunny();
 		hija.toString();
 

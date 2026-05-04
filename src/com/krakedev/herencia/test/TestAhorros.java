@@ -8,11 +8,11 @@ public class TestAhorros {
 
 	public static void main(String[] args) {
 		
-		Padre padre = new Padre();
+		Padre padre = new Padre(0,0);
 		padre.ahorrar(200);
 		System.out.println(padre.getTotalAhorrado());
 		
-		Hija hija = new Hija ();
+		Hija hija = new Hija (4,3);
 		hija.ahorrar(200);
 		System.out.println(hija.getTotalAhorrado());
 		

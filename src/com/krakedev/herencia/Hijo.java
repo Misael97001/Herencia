@@ -5,11 +5,11 @@ public class Hijo extends Padre{
 	private int juguetes;
 	
 	public Hijo() {
-		
+		super(0,0);
 	}
 
 	public Hijo(int virtudes, int defectos, int juguetes) {
-		super();
+		super(virtudes, defectos);
 		setDefectos(defectos);
 		setVirtudes(virtudes);
 		this.juguetes = juguetes;

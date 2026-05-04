@@ -3,8 +3,8 @@ package com.krakedev.herencia;
 
 public class Hija extends Padre{
 
-	public Hija() {
-		super();
+	public Hija(int virtudes, int defectos) {
+		super(virtudes,defectos);
 	}
 	
 	public void escucharBadBunny() {
